@@ -97,17 +97,29 @@ Install dependencies:
 pip install -r requirements.txt
 ```
 
+## Download the Trained Model
+
+The trained Random Forest model is hosted externally because its file size exceeds GitHub's upload limit.
+
+**Download:** [bike_demand_model.pkl](https://drive.google.com/file/d/1PyyqJ4U1CA4ZnhNuifwu8SFbME63DzWi/view?usp=drive_link)
+
+After downloading, place the model file inside the `models/` directory.
+
 ## Running the Application
 
-The trained model file is stored externally because it exceeds GitHub's browser upload limit.
+Install dependencies:
 
-Download `bike_demand_model.pkl` from the project Google Drive link (to be added), and place it in the `models/` folder.
+```bash
+pip install -r requirements.txt
+```
 
-Then run:
+Run the Streamlit application from the project root:
 
 ```bash
 streamlit run src/app.py
 ```
+
+The application loads the trained model from the `models/` directory.
 
 ## Future Improvements
 
