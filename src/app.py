@@ -2,9 +2,17 @@
 import streamlit as st
 import pandas as pd
 import joblib
+import urllib.request
+from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 MODEL_PATH = BASE_DIR / "models" / "bike_demand_model.pkl"
+
+MODEL_URL = "https://github.com/vempadapuharshini-del/Seoul-Bike-Sharing-Demand-Prediction/releases/download/v1.0.0/bike_demand_model.pkl"
+
+if not MODEL_PATH.exists():
+    MODEL_PATH.parent.mkdir(parents=True, exist_ok=True)
+    urllib.request.urlretrieve(MODEL_URL, MODEL_PATH)
 
 model = joblib.load(MODEL_PATH)
 
