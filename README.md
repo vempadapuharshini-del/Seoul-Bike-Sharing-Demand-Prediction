@@ -99,11 +99,27 @@ pip install -r requirements.txt
 
 ## Download the Trained Model
 
-The trained Random Forest model is hosted externally because its file size exceeds GitHub's upload limit.
+The trained Random Forest regression model is available as a GitHub Release asset.
 
-**Download:** [bike_demand_model.pkl](https://drive.google.com/file/d/1PyyqJ4U1CA4ZnhNuifwu8SFbME63DzWi/view?usp=drive_link)
+**Model file:** `bike_demand_model.pkl`
 
-After downloading, place the model file inside the `models/` directory.
+**Download:** [Download Trained Model (37.9 MB)](https://github.com/vempadapuharshini-del/Seoul-Bike-Sharing-Demand-Prediction/releases/download/v1.0.0/bike_demand_model.pkl)
+
+After downloading, place the file inside the `models/` directory.
+
+## Running the Application
+
+Install the required dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Download the trained model into the `models/` directory, then run:
+
+```bash
+streamlit run src/app.py
+```
 
 ## Running the Application
 
