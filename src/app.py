@@ -3,8 +3,10 @@ import streamlit as st
 import pandas as pd
 import joblib
 
-# Load the trained model
-model = joblib.load("bike_demand_model.pkl")
+BASE_DIR = Path(__file__).resolve().parent.parent
+MODEL_PATH = BASE_DIR / "models" / "bike_demand_model.pkl"
+
+model = joblib.load(MODEL_PATH)
 
 st.set_page_config(
     page_title="Bike Demand Predictor",
