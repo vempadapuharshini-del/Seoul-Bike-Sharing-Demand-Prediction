@@ -116,9 +116,4 @@ streamlit run src/app.py
 - Evaluate the model on data from other cities.
 - Investigate time-series forecasting methods.
 
-## Author
 
-**Harshini Vempadapu**
-
-M516 – Business Project  
-Big Data and Artificial Intelligence
